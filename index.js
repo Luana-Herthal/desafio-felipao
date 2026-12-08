@@ -5,22 +5,22 @@ let nivel;
 if(xp<=1000){
     nivel = "Ferro";
 }
-else if(2001>xp>1000){
+else if(2001>xp && xp>1000){
     nivel = "Bronze";
 }
-else if(5001>xp>2000){
+else if(5001>xp && xp>2000){
     nivel = "Prata";
 }
-else if(7001>xp>5000){
+else if(7001>xp && xp>5000){
     nivel = "Ouro";
 }
-else if(8001>xp>7000){
+else if(8001>xp && xp>7000){
     nivel = "Platina";
 }
-else if(9001>xp>8000){
+else if(9001>xp && xp>8000){
     nivel = "Ascendente";
 }
-else if(10001>xp>9000){
+else if(10001>xp && xp>9000){
     nivel = "Imortal";
 }
 else{
